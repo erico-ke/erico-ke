@@ -2,9 +2,9 @@
 
 ---
 
-### 🧰 Languages and Tools
+###  Languages and Tools
 
-#### 💻 Programming Languages
+####  Programming Languages
 <p align="left">
   <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
   <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
@@ -15,14 +15,14 @@
   <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"/>
 </p>
 
-#### 🎨 Web & Markup
+####  Web & Markup
 <p align="left">
   <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
   <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
   <img src="https://img.shields.io/badge/Markdown-ffffff?logo=markdown&style=for-the-badge&color=3b75f3&logoColor=ffffff" alt="Markdown"/>
 </p>
 
-#### 🧮 Databases
+####  Databases
 <p align="left">
   <img src="https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34" alt="Firebase"/>
   <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" alt="Microsoft SQL Server"/>
@@ -30,7 +30,7 @@
   <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
 </p>
 
-#### 🧩 Tools & IDEs
+####  Tools & IDEs
 <p align="left">
   <img src="https://img.shields.io/badge/android%20studio-346ac1?style=for-the-badge&logo=android%20studio&logoColor=white" alt="Android Studio"/>
   <img src="https://img.shields.io/badge/Eclipse-FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white" alt="Eclipse"/>
@@ -45,7 +45,7 @@
   <img src="https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell"/>
 </p>
 
-#### 🎨 Design Tools
+####  Design Tools
 <p align="left">
   <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" alt="Canva"/>
   <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
@@ -53,7 +53,7 @@
   <img src="https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B" alt="Krita"/>
 </p>
 
-#### 💻 Operating Systems
+####  Operating Systems
 <p align="left">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
   <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
@@ -62,7 +62,7 @@
 
 ---
 
-### 📊 Stats
+###  Stats
 
 <p align="center">
   <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=erico-ke&theme=blueberry" alt="Profile Details"/>
@@ -74,7 +74,7 @@
 
 ---
 
-### 🧠 Mentors & Learning Platforms
+###  Mentors & Learning Platforms
 
 <p align="left">
   <img src="https://img.shields.io/badge/-42-black?style=for-the-badge&logo=42&logoColor=white" alt="42"/>
@@ -83,7 +83,7 @@
 
 ---
 
-### 🌐 Connect with Me
+###  Connect with Me
 
 <p align="left">
   <a href="https://linkedin.com/in/erico-ke" target="blank">
