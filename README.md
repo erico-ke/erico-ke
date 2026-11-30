@@ -64,10 +64,6 @@ Backend-focused programming student at 42 Malaga, specializing in microservices 
   </a>
   <a href="https://github.com/erico-ke" target="blank">
     <img src="https://img.shields.io/badge/GitHub-3BA7D8?style=for-the-badge&logo=github&logoColor=white" alt="github"/>
-  </a>
-  <a href="https://devpost.com/eliasricokergaravat?ref_content=user-portfolio&ref_feature=portfolio&ref_medium=global-nav" target="blank">
-    <img src="https://img.shields.io/badge/Devpost-3BA7D8?style=for-the-badge&logo=devpost&logoColor=white" alt="devpost"/>
-  </a>
 </p>
 
 ---
